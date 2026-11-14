@@ -284,12 +284,18 @@
                    </div>
                </div>
            </div>
-           <h2 class="abstract">
-            Disfruta de nuestro Instagram Feed
-           </h2>
-            <div id="instafeed" class="instagram_feed" class="instagram_space">
-
-             </div>
+           <div class="ig-follow">
+               <h2 class="abstract">Síguenos en Instagram</h2>
+               <a class="ig-follow__link" href="https://www.instagram.com/caffe1100m/" target="_blank" rel="noopener" aria-label="Síguenos en Instagram: @caffe1100m (se abre en una pestaña nueva)">
+                  <div class="ig-follow__grid">
+                    <img src="img/initi_1.jpg" alt="Camión cargado de cerezas de café recién cosechadas en Huatusco" class="ig-follow__img" loading="lazy">
+                    <img src="img/ini_2_2.jpg" alt="Cafetal bajo la sombra de árboles nativos en Finca Los Manantiales" class="ig-follow__img" loading="lazy">
+                    <img src="img/contact_1.jpg" alt="Rama de cafeto con cerezas verdes, amarillas y rojas" class="ig-follow__img" loading="lazy">
+                    <img src="img/about_2.jpg" alt="Productor de la familia Marini entre los cafetos" class="ig-follow__img" loading="lazy">
+                  </div>
+                  <span class="btn ig-follow__btn"><i class="fab fa-instagram" aria-hidden="true"></i> @caffe1100m</span>
+               </a>
+           </div>
         </section>
 
    <!-- </div>-->
@@ -375,13 +381,4 @@
     
     <script src="js/index.js"></script>
 </body>
-<script src="js/instafeed.min.js"></script>
-<script type="text/javascript">
-    var feed = new Instafeed({
-      accessToken: 'IGQVJVcmY2QUE0UmgyTnR6cGNyLUxhTTE4cVgzSms1MWdNV0tJcW44OFU2ZAGM4cEg0LUM4b0xkZAEZArdHpoeTZAuQkp5dVMyRTdKbWlCNFE2dURGN2FhNnIzUXVIRldoQlNhN2dKeWRlOXBHeVRnRUx5VAZDZD',
-      limit:9,
-      template: '<a href="{{link}}"><img title="{{caption}}" src="{{image}}" /></a>'
-    });
-    feed.run();
-</script>
 </html>

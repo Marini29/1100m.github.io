@@ -519,28 +519,44 @@ header{
     color:var(--clr-accent);
 }
 
-.instagram_space{
-    height: 500px;
-    padding: 1em;
+/* Bloque "Síguenos en Instagram" */
+.ig-follow{
+    padding: 1em 1em 3em;
+    text-align: center;
 }
-#instafeed {
+.ig-follow__link{
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+    text-decoration: none;
+}
+.ig-follow__grid{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 1fr);
-    grid-column-gap: 5%;
-    grid-row-gap: 5%;
-    max-width: 80%;
-    margin: auto;
-  }
-  
-  #instafeed a {
-    display: block;
-  }
-  
-  #instafeed img {
-    display: block;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: .75em;
+    margin-bottom: 1.5em;
+}
+.ig-follow__img{
     width: 100%;
-  }
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: var(--bs);
+    transition: opacity 250ms linear;
+}
+.ig-follow__link:hover .ig-follow__img,
+.ig-follow__link:focus .ig-follow__img{
+    opacity: .85;
+}
+.ig-follow__btn .fa-instagram{
+    color: inherit;
+    margin-right: .5em;
+}
+@media (min-width: 800px){
+    .ig-follow__grid{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
 /* Project items page*/
 
 .portfolio-item-individual{
