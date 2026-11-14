@@ -397,10 +397,13 @@ header{
     }
 }
 @media (max-aspect-ratio: 16/9) {
-    .video-bg { 
-        width:auto;
+    /* Ventanas más altas que 16:9: los videos ya no se salen del ancho de la página */
+    .video-bg {
+        width: 100%;
         height: 100%;
-        
+    }
+    .video__container1 {
+        height: 56.25vw;
     }
 }
 
