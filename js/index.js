@@ -47,6 +47,11 @@ if (window.matchMedia('(max-width: 700px)').matches) {
 
 
 
+// Año del copyright siempre al día
+document.querySelectorAll('.js-year').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+});
+
 //------------click
 /*var message="Right-click has been disabled";
 function clickIE() {
