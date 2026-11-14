@@ -28,13 +28,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="img/web.png" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap" rel="stylesheet">
-     <!-- jQuery PLUGIN-->
-     <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
-</head>
-<!-- Import the component -->
-<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
-<script nomodule src="https://unpkg.com/@google/model-viewer/dist/model-viewer-legacy.js"></script>
-<!-- Use it like any other HTML element -->
+    <!-- model-viewer: versión fija para que una actualización no rompa la página -->
+    <script type="module" src="https://unpkg.com/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
 
 <style>
 * {
@@ -55,7 +50,7 @@ body {
 .viewer {
   flex: 1 1 auto;
   width: 100%;
-  background-image:  url(../img/Back_3.jpg);
+  background-image:  url(img/Back_3.jpg);
   background-size: cover;
   background-repeat: no-repeat;
   background-blend-mode: multiply;
@@ -74,6 +69,7 @@ header{
 }
 
 </style>
+</head>
 
 <body>
   <header>
@@ -81,7 +77,7 @@ header{
         <a href="index.html#home"><img src="img/logo_mix.png" class="img_logo" alt="Caffè 1100m, inicio"></a>
     </div>
 </header>
-<model-viewer class="viewer" src="img/moka/AR_android.gltf" ios-src="img/moka/AR_ios.usdz" ar ar-scale="auto" ar-status="not-presenting" alt="Caffe 1100m" camera-controls auto-rotate >
+<model-viewer class="viewer" src="img/moka/AR_android.gltf" ios-src="img/moka/AR_ios.usdz" ar ar-scale="auto" ar-status="not-presenting" alt="Modelo 3D de una cafetera moka de Caffè 1100m" camera-controls auto-rotate >
   <button slot="ar-button" style="background-color:white; width: 150px; height: 50px; border-radius: 20px; border: none; position: absolute; top: 16px; right: 16px; z-index: 1000; box-shadow: rgb(0, 0, 0); font-family:'Titillium+Web', sans-serif; font-size: 1rem; font-weight: 300;">
           Activar AR
   </button>
