@@ -390,14 +390,14 @@ header{
 }
 
 @media (min-aspect-ratio: 16/9) {
-    #videoBG {
+    .video-bg {
         height: 100vh;
         object-fit: cover;
         background-position: 50% 50%;
     }
 }
 @media (max-aspect-ratio: 16/9) {
-    #videoBG { 
+    .video-bg { 
         width:auto;
         height: 100%;
         
@@ -744,7 +744,7 @@ header{
 }
 /*Media*/
 @media (max-width: 600px){
-    #videoBG {
+    .video-bg {
         display: none;
     }
     .video__container1{

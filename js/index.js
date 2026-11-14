@@ -28,14 +28,21 @@ navLink.forEach(link =>{
     })
 })
 
- // CONDITION TO DETECT SYSTEM 
-$(document).ready(function(){
-
-      if (screen.width <= 700) {
-      
-      $(".video__container1").remove();
-      }
-});
+// Videos del inicio: en pantallas chicas no se muestran, así que no se descargan.
+var promoVideo = document.querySelector('.video__container1');
+var bgVideo = document.querySelector('.video__wrapper[data-src]');
+if (window.matchMedia('(max-width: 700px)').matches) {
+    if (promoVideo) { promoVideo.remove(); }
+} else {
+    if (promoVideo) {
+        var promo = promoVideo.querySelector('video');
+        promo.addEventListener('mouseover', function () { promo.play().catch(function () {}); });
+    }
+    if (bgVideo) {
+        bgVideo.src = bgVideo.dataset.src;
+        bgVideo.play().catch(function () {});
+    }
+}
 
 
 
