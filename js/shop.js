@@ -61,7 +61,8 @@
             waFloat: 'Escríbenos por WhatsApp',
             waHello: 'Hola, tengo una pregunta sobre Caffè 1100m.',
             mxOnly: 'Envíos solo dentro de México.',
-            privacy: 'Usamos tus datos solo para atender tu pedido.'
+            privacy: 'Usamos tus datos solo para atender tu pedido.',
+            privacyLink: 'Aviso de privacidad'
         },
         en: {
             size: 'Size',
@@ -111,7 +112,8 @@
             waFloat: 'Message us on WhatsApp',
             waHello: 'Hello, I have a question about Caffè 1100m.',
             mxOnly: 'We ship within Mexico only.',
-            privacy: 'We use your details only to handle your order.'
+            privacy: 'We use your details only to handle your order.',
+            privacyLink: 'Privacy notice (in Spanish)'
         }
     };
     var T = TEXT[LANG];
@@ -413,7 +415,10 @@
             field('notas', T.orderNotes, { textarea: true, placeholder: T.notesPlaceholder, maxlength: '300' }),
             ui.formError,
             el('button', { class: 'btn cart-form__send', type: 'submit' }, [el('span', { class: 'cart-form__send-icon', html: ICON_WA }), T.send]),
-            el('p', { class: 'cart-form__privacy', text: T.privacy })
+            el('p', { class: 'cart-form__privacy' }, [
+                T.privacy + ' ',
+                el('a', { href: 'privacidad.html', hreflang: 'es', text: T.privacyLink })
+            ])
         ]);
         form.addEventListener('submit', onCheckout);
         return form;
