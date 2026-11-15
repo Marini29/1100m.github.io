@@ -29,65 +29,65 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
     <link rel="icon" href="img/web.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/799e35b536.js" crossorigin="anonymous"></script>
     <!--link to the css file-->
     <link rel="stylesheet" href="css/port-6.css">
     <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/site.css">
 </head>
 
 <body>
-    <header>
-        <div class="logo">
-            <a href="index.html#home"><img src="img/logo_mix.png" class="img_logo" alt="Caffè 1100m, inicio"></a>
-
-        </div>
-        <button class="nav__toggle" aria-label="Abrir o cerrar el menú">
-            <span class="hamburger"></span>
+    <header class="site-header">
+        <a class="site-header__logo" href="index.html#home"><img src="img/logo-wordmark.svg" alt="Caffè 1100m, inicio" width="87" height="38"></a>
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+            <ul class="site-nav__list">
+                <li><a href="#products" class="site-nav__link">Cafés</a></li>
+                <li><a href="#initiative" class="site-nav__link">La finca</a></li>
+                <li><a href="about.html" class="site-nav__link">Quiénes somos</a></li>
+                <li><a href="#contact" class="site-nav__link">Cómo pedir</a></li>
+                <li><a href="index_en.html" class="site-nav__link site-nav__link--lang" lang="en" aria-label="English version">EN</a></li>
+            </ul>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Abrir o cerrar el menú" aria-controls="site-nav" aria-expanded="false">
+            <span></span><span></span><span></span>
         </button>
-        <div class="nav">
-            <nav class="nav_">
-                <ul class="nav__list">
-                    <li class="nav__item"><a href="#home" class="nav__link">Inicio</a></li>
-                    <li class="nav__item"><a href="#initiative" class="nav__link">Iniciativa</a></li>
-                    <li class="nav__item"><a href="about.html" class="nav__link">Quienes somos</a></li>
-                    <li class="nav__item"><a href="#products" class="nav__link">Productos</a></li>
-                    <li class="nav__item"><a href="#contact" class="nav__link">Contacto</a></li>
-                    <li class="nav__item"><a href="index_en.html" class="nav__link">EN</a></li>
-                </ul>
-            </nav>
-        </div>
     </header>
-   <!-- <div class="intro__wrapper">-->
-        <section class="intro" id="home">
-          <!--  <div class="img__background--port"style="background-image:url(img/project7/portfolio-back.png)"></div>-->
-            <div class="text__wrapper">
-                <div class="video__container1">
-                    <video class="video-bg video__wrapper1" src="img/Video_Caffe1100m_CLC.mp4" poster="img/poster_video.jpg" preload="none" controls muted playsinline aria-label="Video de presentación de Caffè 1100m"></video>
-                </div>
-                <div class="video__container">
-                    <video class="video-bg video__wrapper" data-src="img/fondo_caffe.mp4" preload="none" loop muted playsinline poster="img/fondo_web_final.jpg" aria-hidden="true" tabindex="-1"></video>
-                    <div class="section__title--port">
-                        <h2>Cultivo de niebla y sombra</h2>
-                    </div>
-                    <div class="section__subtitle--intro">
-                        <h2>Café con propósito</h2>
-                    </div>
-                    <div class="task__port">
-                        <h3>Finca los manantiales</h3>
-                        <ul>
-                            <li>1100 m s. n. m.</li>
-                            <li>productor local</li>
-                            <li>café de altura</li>
-                        </ul>
-                    </div>
-                </div>
+   <section class="hero" id="home">
+        <div class="hero__mountain" aria-hidden="true"></div>
+        <div class="hero__content">
+            <p class="hero__eyebrow">Finca Los Manantiales · Huatusco, Veracruz</p>
+            <h1 class="hero__title">Café de niebla y&nbsp;sombra</h1>
+            <p class="hero__lead">Café de especialidad 100% arábica, cultivado bajo la sombra de árboles nativos en las altas montañas de Veracruz. Directo de nuestra familia a tu taza.</p>
+            <div class="hero__actions">
+                <a class="button button--primary" href="#products">Comprar café</a>
+                <a class="button button--ghost" href="about.html">Conoce la finca</a>
             </div>
-        </section>
+        </div>
+        <ul class="hero__facts">
+            <li><strong>1100–1200 m</strong> sobre el nivel del mar</li>
+            <li><strong>Bajo sombra</strong> de árboles nativos</li>
+            <li><strong>100% arábica</strong> de proceso lavado</li>
+            <li><strong>Envíos</strong> a todo México</li>
+        </ul>
+    </section>
+    <section class="section section--light shop-section" id="products">
+        <div class="section__head">
+            <p class="eyebrow">Tienda</p>
+            <h2 class="section__title">Nuestros cafés</h2>
+            <p class="section__lead">Elige tu mezcla, la presentación y la molienda. Armas tu pedido aquí y lo confirmamos contigo por WhatsApp.</p>
+        </div>
+        <ul class="shop-shared" id="shop-shared"></ul>
+        <noscript><p class="shop-noscript">Para armar tu pedido en línea activa JavaScript en tu navegador, o escríbenos directo por <a href="https://wa.me/522731422271">WhatsApp</a>.</p></noscript>
+        <div class="shop-grid" id="shop-grid"></div>
+    </section>
         <section class="my-services" id="initiative">
-            <h1 class="abstract">Iniciativa</h1>
+            <h2 class="abstract">La finca y nuestra iniciativa</h2>
+            <div class="promo-video">
+                <video class="promo-video__player" src="img/Video_Caffe1100m_CLC.mp4" poster="img/poster_video.jpg" preload="none" controls playsinline aria-label="Video de presentación de Caffè 1100m"></video>
+            </div>
             <div class="services">
                 <div class="service">
                     <h3>1. Del productor a tu taza</h3>
@@ -142,11 +142,8 @@
             <a href="about.html" class="btn">Quienes somos</a>
         </div>
         </section>
-        <section class="my-work" id="products" >
-            <h1 class="abstract">Productos</h1>
-            <ul class="shop-shared" id="shop-shared"></ul>
-            <noscript><p class="shop-noscript">Para armar tu pedido en línea activa JavaScript en tu navegador, o escríbenos directo por <a href="https://wa.me/522731422271">WhatsApp</a>.</p></noscript>
-            <div class="shop-grid" id="shop-grid"></div>
+<!-- </div>-->
+   <section class="my-work ig-section">
            <div class="ig-follow">
                <h2 class="abstract">Síguenos en Instagram</h2>
                <a class="ig-follow__link" href="https://www.instagram.com/caffe1100m/" target="_blank" rel="noopener" aria-label="Síguenos en Instagram: @caffe1100m (se abre en una pestaña nueva)">
@@ -159,12 +156,11 @@
                   <span class="btn ig-follow__btn"><i class="fab fa-instagram" aria-hidden="true"></i> @caffe1100m</span>
                </a>
            </div>
-        </section>
+    </section>
 
-   <!-- </div>-->
    <section class="section_contact" id="contact">
     <div class="portfolio-item-individual"><!--queria ahcer un grid de 4x4 o 1:1 para imagen y texto-->
-        <h1 class="abstract_c">Contacto y Pedidos</h1>
+        <h2 class="abstract_c">Contacto y Pedidos</h2>
         <p class="pedidos_p">Pedir tu café es muy fácil. Hacemos envíos solo dentro de México.</p>
         <ol class="order-steps">
             <li class="order-steps__item"><strong>Arma tu pedido</strong> Elige tus cafés, la presentación y la molienda, y agrégalos al carrito.</li>

@@ -1,16 +1,18 @@
-const navToggle = document.querySelector('.nav__toggle');
-const navLink = document.querySelectorAll('.nav__link');
+const navToggle = document.querySelector('.site-nav__toggle, .nav__toggle');
+const navLink = document.querySelectorAll('.site-nav__link, .nav__link');
 
 //----------------------------------------------------------------------------
 navToggle.addEventListener('click', () => {
 
-    document.body.classList.toggle('nav__open');
+    const open = document.body.classList.toggle('nav__open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
 
 });
 
 navLink.forEach(link =>{
     link.addEventListener('click', () =>{
         document.body.classList.remove('nav__open');
+        navToggle.setAttribute('aria-expanded', 'false');
     })
 })
 
