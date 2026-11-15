@@ -10,7 +10,8 @@
 
     var WHATSAPP = (window.CAFFE_SHOP && window.CAFFE_SHOP.whatsapp) || '522731422271';
     var LANG = (document.documentElement.lang || 'es').toLowerCase().indexOf('en') === 0 ? 'en' : 'es';
-    var MAX_PEOPLE = 60;
+    // Máximo de personas por recorrido
+    var MAX_PEOPLE = 20;
 
     var T = {
         es: {
