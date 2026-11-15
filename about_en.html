@@ -14,7 +14,6 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="Café, cafe, caffè, coffee, coffee shop, shade, shadegrown coffee, shade-grown coffee, sustainability, global sustainable goals, enviroment, retail, shop, market, local consumer, local market, local business, covid, jesus marini parissi">
     <title>About us | Caffè 1100m</title>
     <meta name="description" content="We are the Marini Parissi family: growers of shade-grown 100% Arabica coffee at 1100–1200 m above sea level in the high mountains of Huatusco, Veracruz, Mexico.">
     <meta property="og:type" content="website">
@@ -27,86 +26,144 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="img/web.png" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
-    <link rel="icon" href="img/web.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/799e35b536.js" crossorigin="anonymous"></script>
-    <!--link to the css file-->
-    <link rel="stylesheet" href="css/port-6.css">
-
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/site.css">
 </head>
 
 <body>
-    <header>
-        <div class="logo">
-            <a href="index_en.html#home"><img src="img/logo_mix.png" class="img_logo" alt="Caffè 1100m, home"></a>
-
-        </div>
-        <button class="nav__toggle" aria-label="Open or close the menu">
-            <span class="hamburger"></span>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="site-header__logo" href="index_en.html#home"><img src="img/logo-wordmark.svg" alt="Caffè 1100m, home" width="87" height="38"></a>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <ul class="site-nav__list">
+                <li><a href="index_en.html#products" class="site-nav__link">Coffees</a></li>
+                <li><a href="index_en.html#initiative" class="site-nav__link">The farm</a></li>
+                <li><a href="about_en.html" class="site-nav__link" aria-current="page">About us</a></li>
+                <li><a href="index_en.html#contact" class="site-nav__link">How to order</a></li>
+                <li><a href="about.html" class="site-nav__link site-nav__link--lang" lang="es" aria-label="Versión en español">ES</a></li>
+            </ul>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open or close the menu" aria-controls="site-nav" aria-expanded="false">
+            <span></span><span></span><span></span>
         </button>
-        <div class="nav">
-            <nav class="nav_">
-                <ul class="nav__list">
-                    <li class="nav__item"><a href="index_en.html#home" class="nav__link">Home</a></li>
-                    <li class="nav__item"><a href="index_en.html#initiative" class="nav__link">Initiative</a></li>
-                    <li class="nav__item"><a href="about_en.html" class="nav__link">About us</a></li>
-                    <li class="nav__item"><a href="index_en.html#products" class="nav__link">Products</a></li>
-                    <li class="nav__item"><a href="index_en.html#contact" class="nav__link">Contact</a></li>
-                    <li class="nav__item"><a href="about.html" class="nav__link">ES</a></li>
-                </ul>
-            </nav>
-        </div>
     </header>
-   <!-- <div class="intro__wrapper">-->
-    <section class="section_about">
-        <div class="about_img">            
-        </div>
-        <div class="about_text">
-            <p class="about_text_p">
-                Shade-grown 100% Arabica coffee harvested at 1100 - 1200 meters above the sea level in the high mountains of Huatusco, Veracruz. Surrounded by fruit and regional trees that reduce CO2 emissions, protecting the biodiversity and the aquifers that nurture this land. The brand of the Marini Parissi family is introducing the experience of hand-picked coffee to your cup directly from their coffee farm.            </p>
-    
+    <main id="main">
+    <section class="page-hero">
+        <div class="page-hero__mountain" aria-hidden="true"></div>
+        <div class="page-hero__inner">
+            <p class="eyebrow">About us</p>
+            <h1 class="page-hero__title">One family, one farm, one coffee</h1>
+            <p class="page-hero__lead">We are the Marini Parissi family, coffee growers in the high mountains of Huatusco, Veracruz, Mexico.</p>
         </div>
     </section>
-   <!-- </div>-->
 
-    <footer  class="footer">
-    <div class="footer__email">
-        <a href="mailto:info@caffe1100m.com" class="footer__link">info@caffe1100m.com</a>
-    </div>
-    <div class="footer__social">
-        <ul class="social-list1">
-            <li class="social-list__item1">
-                <a class="social-list__link1" href="https://www.facebook.com/caffe1100m/" aria-label="Caffè 1100m on Facebook">
-                    <i class="fab fa-facebook fa-lg"></i>
-                </a>
-            </li>
-            <li class="social-list__item1">
-                <a class="social-list__link1" href="https://www.instagram.com/caffe1100m/" aria-label="Caffè 1100m on Instagram">
-                    <i class="fab fa-instagram fa-lg">
+    <section class="section section--light">
+        <div class="split">
+            <picture><source srcset="img/about_2.webp" type="image/webp"><img src="img/about_2.jpg" alt="A Marini family grower standing among the coffee trees at the farm" class="split__img" width="1200" height="1600"></picture>
+            <div class="split__text">
+                <p class="eyebrow">The farm</p>
+                <h2 class="section__title">Finca Los Manantiales</h2>
+                <p>Shade-grown 100% Arabica coffee harvested at 1100–1200 meters above sea level in the high mountains of Huatusco, Veracruz. Surrounded by fruit and regional trees that reduce CO2 emissions and protect the biodiversity and the aquifers that nurture this land. The Marini Parissi family brand brings the experience of hand-picked coffee to your cup, directly from their coffee farm.</p>
+                <ul class="facts-list">
+                    <li><span>Place</span><span>Tlavictepan, Huatusco, Veracruz</span></li>
+                    <li><span>Altitude</span><span>1100–1200 m above sea level</span></li>
+                    <li><span>Farming</span><span>Under the shade of native trees</span></li>
+                    <li><span>Process</span><span>Washed</span></li>
+                    <li><span>Varieties</span><span>Geisha, catimor, costa rica 95, colombia and marsellesa</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
-                    </i>
-                </a>
+    <section class="section section--dark">
+        <div class="section__head">
+            <p class="eyebrow">Our initiative</p>
+            <h2 class="section__title">Why we do this</h2>
+        </div>
+        <ol class="initiative">
+            <li class="initiative__item">
+                <span class="initiative__n" aria-hidden="true">01</span>
+                <h3>From producer to your cup</h3>
+                <p>Our new reality started with a society moving towards local consumption, where small producers seek to add value to their products and reach the end user directly. The result is a faster activation of the local economy, enriching the area and the producer families.</p>
+                <p>An initiative of young people with the vision and desire to raise the name of the High Mountains of Huatusco, Veracruz, Mexico.</p>
             </li>
-            <li class="social-list__item1">
-                <a class="social-list__link1" href="https://wa.me/522731422271" aria-label="Message us on WhatsApp"> 
-                        <i class="fab fa-whatsapp fa-lg"></i> 
-                    </a>
+            <li class="initiative__item">
+                <span class="initiative__n" aria-hidden="true">02</span>
+                <h3>Shade-grown coffee</h3>
+                <p>While intensive coffee crops (sun-grown coffee) can have higher yields, shade-grown coffee outperforms them in terms of sustainability.</p>
+                <p>In various studies, shade crops stand out especially in conserving habitat for animals and birds, preventing soil erosion, sequestering carbon and improving pollination. They are also less sensitive to the repercussions of climate change.</p>
             </li>
-        </ul>
-    </div>
-    <div class="footer__logo">
-        <a href="index_en.html#home"><img src="img/green_logo.png" alt="Caffè 1100m, home" loading="lazy"></a>
-    </div>
-    <div class="footer__copy">
-        Copyright <i class="far fa-copyright" aria-hidden="true"></i> <span class="js-year">2026</span> Caffè 1100 M
-    </div>
+            <li class="initiative__item">
+                <span class="initiative__n" aria-hidden="true">03</span>
+                <h3>Initiative against climate change</h3>
+                <p>Global warming predictions point to a reduction in coffee-growing area of up to 30 percent by 2050. Some of these changes will occur in high-quality coffee production areas, such as the high mountains of the Veracruz region in Mexico.</p>
+                <p>That is why it is crucial to take action to mitigate the activities that have caused this climate change. <a class="text-link" href="https://www.reuters.com/article/centralamerica-coffee/central-america-coffee-land-to-shrink-as-globe-warms-idUSN1924362420100519?type=marketsNews" target="_blank" rel="noopener">Reference (Reuters)</a></p>
+            </li>
+            <li class="initiative__item">
+                <span class="initiative__n" aria-hidden="true">04</span>
+                <h3>Technological development and innovation</h3>
+                <p>Caffè 1100m seeks to create a synergy between the artisanal and the technological. By bringing together technology, young people and the most experienced growers, we aim to complete the production cycle by bringing our coffee directly to your hands.</p>
+                <p>Thanks to your support, we can help restore the Mexican countryside while mitigating the effects of climate change, every time you enjoy a good cup of coffee.</p>
+            </li>
+        </ol>
+    </section>
 
+    <section class="section section--light">
+        <div class="gallery">
+            <picture><source srcset="img/finca-familia.webp" type="image/webp"><img src="img/finca-familia.jpg" alt="A member of the Marini family smiling among the coffee trees" class="gallery__img" width="1000" height="1778" loading="lazy"></picture>
+            <picture><source srcset="img/finca-arbol.webp" type="image/webp"><img src="img/finca-arbol.jpg" alt="Coffee tree loaded with cherries in the morning sun" class="gallery__img" width="1000" height="1778" loading="lazy"></picture>
+            <picture><source srcset="img/finca-vista.webp" type="image/webp"><img src="img/finca-vista.jpg" alt="View of the Huatusco mountains with a snow-capped peak in the distance" class="gallery__img" width="1000" height="1778" loading="lazy"></picture>
+        </div>
+    </section>
+
+    <section class="cta-band">
+        <h2 class="cta-band__title">Taste the coffee from our farm</h2>
+        <a class="btn" href="index_en.html#products">See the coffees</a>
+    </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div>
+                <a class="site-footer__logo" href="index_en.html#home"><img src="img/logo-wordmark.svg" alt="Caffè 1100m, home" width="106" height="46" loading="lazy"></a>
+                <p class="site-footer__about">Specialty coffee, shade-grown by the Marini Parissi family at Finca Los Manantiales in Huatusco, Veracruz, Mexico.</p>
+            </div>
+            <nav aria-label="Footer">
+                <p class="site-footer__title">The site</p>
+                <ul>
+                    <li><a href="index_en.html#products">Coffees</a></li>
+                    <li><a href="index_en.html#initiative">The farm</a></li>
+                    <li><a href="about_en.html">About us</a></li>
+                    <li><a href="index_en.html#contact">How to order</a></li>
+                    <li><a href="envios.html" hreflang="es">Shipping and returns (in Spanish)</a></li>
+                    <li><a href="privacidad.html" hreflang="es">Privacy notice (in Spanish)</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="site-footer__title">Contact</p>
+                <ul>
+                    <li><a href="mailto:info@caffe1100m.com">info@caffe1100m.com</a></li>
+                    <li><a href="https://wa.me/522731422271" target="_blank" rel="noopener">WhatsApp: 273 142 2271</a></li>
+                    <li>Av. 2 Poniente 433, Huatusco, Veracruz</li>
+                </ul>
+                <ul class="site-footer__social">
+                    <li><a href="https://www.facebook.com/caffe1100m/" target="_blank" rel="noopener" aria-label="Caffè 1100m on Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.instagram.com/caffe1100m/" target="_blank" rel="noopener" aria-label="Caffè 1100m on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+                    <li><a href="https://wa.me/522731422271" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="site-footer__copy">© <span class="js-year">2026</span> Caffè 1100m. All rights reserved.</p>
     </footer>
-    
-    <script src="js/index.js"></script>
 
+    <script src="js/index.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/shop.js"></script>
 </body>
 </html>
