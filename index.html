@@ -56,24 +56,62 @@
         </button>
     </header>
    <section class="hero" id="home">
-        <div class="hero__mountain" aria-hidden="true"></div>
-        <div class="hero__content">
-            <p class="hero__eyebrow">Finca Los Manantiales · Huatusco, Veracruz</p>
-            <h1 class="hero__title">Café de niebla y&nbsp;sombra</h1>
-            <p class="hero__lead">Café de especialidad 100% arábica, cultivado bajo la sombra de árboles nativos en las altas montañas de Veracruz. Directo de nuestra familia a tu taza.</p>
-            <div class="hero__actions">
-                <a class="button button--primary" href="#products">Comprar café</a>
-                <a class="button button--ghost" href="about.html">Conoce la finca</a>
+        <div class="hero__inner">
+            <div class="hero__content">
+                <p class="hero__eyebrow">Familia productora · Huatusco, Veracruz</p>
+                <h1 class="hero__title">Del productor <span class="hero__title-accent">a tu taza</span></h1>
+                <p class="hero__lead">Somos la familia Marini Parissi. Cultivamos café de especialidad bajo la sombra de árboles nativos en Finca Los Manantiales y te lo enviamos directo, sin intermediarios.</p>
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#products">Comprar café</a>
+                    <a class="button button--ghost" href="#journey">Así llega a tu taza</a>
+                </div>
+                <ul class="hero__facts">
+                    <li><strong>1100–1200 m</strong> s. n. m.</li>
+                    <li><strong>100% arábica</strong> bajo sombra</li>
+                    <li><strong>Envíos</strong> a todo México</li>
+                </ul>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__mountain" aria-hidden="true"></div>
+                <figure class="hero__card hero__card--farm">
+                    <video class="hero__video" data-src="img/cosecha.mp4" poster="img/cosecha-poster.jpg" width="540" height="960" muted loop playsinline preload="none" aria-label="Manos cosechando cerezas de café maduras en la finca"></video>
+                    <figcaption class="hero__tag">En la finca: cosecha a mano</figcaption>
+                </figure>
+                <figure class="hero__card hero__card--cup">
+                    <picture><source srcset="img/Product_7_.webp" type="image/webp"><img src="img/Product_7_.jpg" alt="Bolsa de café Caffè 1100m Huatusco Blend" class="hero__bag" width="1000" height="667"></picture>
+                    <figcaption class="hero__tag hero__tag--kraft">En tu casa: listo para tu taza</figcaption>
+                </figure>
             </div>
         </div>
-        <ul class="hero__facts">
-            <li><strong>1100–1200 m</strong> sobre el nivel del mar</li>
-            <li><strong>Bajo sombra</strong> de árboles nativos</li>
-            <li><strong>100% arábica</strong> de proceso lavado</li>
-            <li><strong>Envíos</strong> a todo México</li>
-        </ul>
     </section>
-    <section class="section section--light shop-section" id="products">
+
+    <section class="journey" id="journey" aria-labelledby="journey-title">
+        <div class="journey__head">
+            <p class="eyebrow">Sin intermediarios</p>
+            <h2 class="journey__title" id="journey-title">El camino de tu café</h2>
+            <p class="journey__lead">Todo pasa por nuestras manos: de la planta a la bolsa que llega a tu puerta.</p>
+        </div>
+        <ol class="journey__steps">
+            <li class="journey__step">
+                <picture><source srcset="img/finca-vivero.webp" type="image/webp"><img src="img/finca-vivero.jpg" alt="Vivero de cafetos creciendo bajo malla sombra" class="journey__img" width="1000" height="1778" loading="lazy"></picture>
+                <div class="journey__text"><span class="journey__n">01</span><h3>Cultivamos bajo sombra</h3><p>Entre árboles nativos, a más de 1100 metros de altura.</p></div>
+            </li>
+            <li class="journey__step">
+                <picture><source srcset="img/finca-cerezas.webp" type="image/webp"><img src="img/finca-cerezas.jpg" alt="Racimo de cerezas de café rojas y maduras en la planta" class="journey__img" width="1000" height="1778" loading="lazy"></picture>
+                <div class="journey__text"><span class="journey__n">02</span><h3>Cosechamos a mano</h3><p>Solo las cerezas maduras, una por una.</p></div>
+            </li>
+            <li class="journey__step">
+                <picture><source srcset="img/finca-tueste.webp" type="image/webp"><img src="img/finca-tueste.jpg" alt="Granos de café tostado en una pala" class="journey__img" width="1000" height="1778" loading="lazy"></picture>
+                <div class="journey__text"><span class="journey__n">03</span><h3>Tostamos cada mezcla</h3><p>Con el punto de tueste que pide cada método.</p></div>
+            </li>
+            <li class="journey__step">
+                <picture><source srcset="img/finca-bolsas.webp" type="image/webp"><img src="img/finca-bolsas.jpg" alt="Bolsas de Caffè 1100m listas para enviarse" class="journey__img" width="1000" height="1778" loading="lazy"></picture>
+                <div class="journey__text"><span class="journey__n">04</span><h3>Lo enviamos a tu puerta</h3><p>De la finca a tu casa, en todo México.</p></div>
+            </li>
+        </ol>
+    </section>
+
+<section class="section section--light shop-section" id="products">
         <div class="section__head">
             <p class="eyebrow">Tienda</p>
             <h2 class="section__title">Nuestros cafés</h2>
@@ -83,85 +121,62 @@
         <noscript><p class="shop-noscript">Para armar tu pedido en línea activa JavaScript en tu navegador, o escríbenos directo por <a href="https://wa.me/522731422271">WhatsApp</a>.</p></noscript>
         <div class="shop-grid" id="shop-grid"></div>
     </section>
-        <section class="my-services" id="initiative">
-            <h2 class="abstract">La finca y nuestra iniciativa</h2>
-            <div class="promo-video">
-                <video class="promo-video__player" src="img/Video_Caffe1100m_CLC.mp4" poster="img/poster_video.jpg" preload="none" controls playsinline aria-label="Video de presentación de Caffè 1100m"></video>
-            </div>
-            <div class="services">
-                <div class="service">
-                    <h3>1. Del productor a tu taza</h3>
-                    <p>
-                        En esta nueva realidad la sociedad se está moviendo hacia un <strong>consumo local</strong>, donde el <strong>pequeño productor</strong> está buscando darle un valor agregado a su producción y lograr llegar <strong>directamente al usuario final</strong>. Generando como resultado la <strong>activación de la economía local</strong>, permitiendo enriquecer la zona y a las familias productoras. Una iniciativa de jóvenes con visión y ganas de <strong>poner en alto</strong> el nombre de la región de las <strong>Altas Montañas de Huatusco, Veracruz.</strong>
-                    </p>
-                </div><!-- service 1-->
-                <div class="service">
-                    <picture><source srcset="img/initi_1.webp" type="image/webp"><img class="img_service" src="img/initi_1.jpg" alt="Camión cargado de cerezas de café recién cosechadas en Huatusco" loading="lazy"></picture>
-                </div><!-- service 2-->
-                <div class="service">
-                    <picture><source srcset="img/ini_2_2.webp" type="image/webp"><img class="img_service" src="img/ini_2_2.jpg" alt="Cafetal creciendo bajo la sombra de árboles nativos" loading="lazy"></picture>
-                </div><!-- service 2-->
-                <div class="service">
-                    <h3>2. Shade-grown coffee</h3>
-                    <p>
-                        Mientras que los cultivos intensivos de café <strong>(directo bajo sol)</strong> pueden tener grandes rendimientos, <strong>el cultivo de café en sombra</strong> los sobrepasa notablemente en términos de <strong>sustentabilidad.</strong> En diversos estudios, <strong>los cultivos de sombra sobresalen</strong> especialmente en la <strong>conservación del hábitat</strong> para animales, aves, erosión de la tierra, <strong>captura de carbono</strong> y mejoramiento de la polinización. Además de que son menos propensos a las repercusiones del <strong>cambio climático.</strong>                    </p>
-                </div><!-- service 2-->
-
-                <div class="service">  
-                    <h3>3. Iniciativa contra el cambio climático</h3>
-                    <p class="service__list">
-                        Estudios y predicciones sobre el <strong>calentamiento global</strong> señalan una <strong>reducción</strong> del área cafetalera de hasta un <strong>30 por ciento</strong> para el 2050, algunos de estos cambios <strong>ocurrirán en áreas de producción de café de alta calidad</strong>, como la región de Veracruz en México. Por lo cual, es importante <strong>generar acciones para mitigar</strong> las actividades que han provocado este cambio climático. 
-                        <br><br><a href="https://www.reuters.com/article/centralamerica-coffee/central-america-coffee-land-to-shrink-as-globe-warms-idUSN1924362420100519?type=marketsNews" class="service_link">Referencia</a>                   
-                     </p>
-                </div><!-- service 3-->
-                <div class="service">
-                    <picture><source srcset="img/ini3_v2.webp" type="image/webp"><img class="img_service" src="img/ini3_v2.jpg" alt="Cafetal de sombra con los Objetivos de Desarrollo Sostenible 13, 15 y 12" loading="lazy"></picture>
-                </div><!-- service 2-->
-                <div class="service">
-                    <picture><source srcset="img/ini4_w.webp" type="image/webp"><img class="img_service" src="img/ini4_w.jpg" alt="Taza de espresso junto al teclado de una laptop" loading="lazy"></picture>
-                </div><!-- service 2-->
-                
-                <div class="service">
-                    <h3>4. Desarrollo tecnológico e innovación</h3>
-                   <p>
-                    Caffè 1100m busca crear una sinergia entre lo artesanal y lo tecnológico. A través de la integración de los jóvenes, la tecnología y la gente más experimentada buscamos completar los ciclos productivos llevando nuestro café directamente hasta tus manos. Gracias a ti podremos restaurar el campo mexicano y al mismo tiempo mitigar los efectos del cambio climático, cada vez que disfrutas una buena taza de café.                    </p>
-                </div> <!--service 1-->
-                <!--
-                <div class="service">
-                    <h3>5. Mantenimiento de flora y fauna</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, eos nulla cum repudiandae perspiciatis natus explicabo, quasi iste dolores distinctio quisquam. Corporis provident repellat illum minus voluptates, inventore beatae nobis possimus sapiente facere quaerat magni natus adipisci, repudiandae odit dolor voluptatum officia perspiciatis tempore neque! Molestias quasi esse dolore illo?</p>
-    
-                </div>service 2
-                <div class="service">
-                    <h3>6. Visibilidad internacional</h3>
-                    <p class="service__list">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, eos nulla cum repudiandae perspiciatis natus explicabo, quasi iste dolores distinctio quisquam. Corporis provident repellat illum minus voluptates, inventore beatae nobis possimus sapiente facere quaerat magni natus adipisci, repudiandae odit dolor voluptatum officia perspiciatis tempore neque! Molestias quasi esse dolore illo?</p>
-    
-                </div> service 3 -->
-            </div>
-        <div class="service_btn">
-            <a href="about.html" class="btn">Quienes somos</a>
+        <section class="section section--dark finca" id="initiative">
+        <div class="section__head">
+            <p class="eyebrow">La finca</p>
+            <h2 class="section__title">Café con propósito</h2>
+            <p class="section__lead">Somos pequeños productores de las Altas Montañas de Huatusco. Vendemos nuestro café directamente a quien lo disfruta: así el valor se queda en la región y en las familias que lo cultivan.</p>
         </div>
-        </section>
-<!-- </div>-->
-   <section class="my-work ig-section">
-           <div class="ig-follow">
-               <h2 class="abstract">Síguenos en Instagram</h2>
-               <a class="ig-follow__link" href="https://www.instagram.com/caffe1100m/" target="_blank" rel="noopener" aria-label="Síguenos en Instagram: @caffe1100m (se abre en una pestaña nueva)">
-                  <div class="ig-follow__grid">
-                    <picture><source srcset="img/initi_1.webp" type="image/webp"><img src="img/initi_1.jpg" alt="Camión cargado de cerezas de café recién cosechadas en Huatusco" class="ig-follow__img" loading="lazy"></picture>
-                    <picture><source srcset="img/ini_2_2.webp" type="image/webp"><img src="img/ini_2_2.jpg" alt="Cafetal bajo la sombra de árboles nativos en Finca Los Manantiales" class="ig-follow__img" loading="lazy"></picture>
-                    <picture><source srcset="img/contact_1.webp" type="image/webp"><img src="img/contact_1.jpg" alt="Rama de cafeto con cerezas verdes, amarillas y rojas" class="ig-follow__img" loading="lazy"></picture>
-                    <picture><source srcset="img/about_2.webp" type="image/webp"><img src="img/about_2.jpg" alt="Productor de la familia Marini entre los cafetos" class="ig-follow__img" loading="lazy"></picture>
-                  </div>
-                  <span class="btn ig-follow__btn"><i class="fab fa-instagram" aria-hidden="true"></i> @caffe1100m</span>
-               </a>
-           </div>
+        <div class="promo-video">
+            <video class="promo-video__player" src="img/Video_Caffe1100m_CLC.mp4" poster="img/poster_video.jpg" preload="none" controls playsinline aria-label="Video de presentación de Caffè 1100m"></video>
+        </div>
+        <div class="feature">
+            <div class="feature__media"><picture><source srcset="img/finca-vista.webp" type="image/webp"><img src="img/finca-vista.jpg" alt="Vista de las montañas de Huatusco con un pico nevado al fondo, desde la finca" class="feature__img" width="1000" height="1778" loading="lazy"></picture></div>
+            <div class="feature__text">
+                <h3>Bajo sombra, a favor del bosque</h3>
+                <p>El café a pleno sol rinde más, pero el cultivo bajo sombra lo supera por mucho en sustentabilidad: conserva el hábitat de aves y animales, protege el suelo de la erosión, captura carbono y favorece la polinización.</p>
+            </div>
+        </div>
+        <div class="feature feature--flip">
+            <div class="feature__media"><picture><source srcset="img/finca-mariposa.webp" type="image/webp"><img src="img/finca-mariposa.jpg" alt="Mariposa posada sobre una mano en la finca" class="feature__img" width="1000" height="1778" loading="lazy"></picture></div>
+            <div class="feature__text">
+                <h3>Una respuesta al cambio climático</h3>
+                <p>Se estima que el calentamiento global podría reducir hasta 30% el área cafetalera para 2050, incluso en zonas de café de alta calidad como Veracruz. Cultivar bajo sombra es nuestra manera de cuidar la tierra que nos da el café.</p>
+                <p><a class="text-link" href="https://www.reuters.com/article/centralamerica-coffee/central-america-coffee-land-to-shrink-as-globe-warms-idUSN1924362420100519?type=marketsNews" target="_blank" rel="noopener">Leer la referencia (Reuters)</a></p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="feature__media"><picture><source srcset="img/finca-cosecha.webp" type="image/webp"><img src="img/finca-cosecha.jpg" alt="Dos mujeres de la familia cosechando cerezas de café" class="feature__img" width="1000" height="1778" loading="lazy"></picture></div>
+            <div class="feature__text">
+                <h3>Lo artesanal y lo tecnológico</h3>
+                <p>Unimos la experiencia de quienes han trabajado el campo toda la vida con las ideas de los jóvenes y la tecnología, para llevar el café de la finca directamente a tus manos. Cada taza ayuda a restaurar el campo mexicano.</p>
+                <p><a class="button button--ghost" href="about.html">Conoce a la familia</a></p>
+            </div>
+        </div>
     </section>
 
-   <section class="section_contact" id="contact">
-    <div class="portfolio-item-individual"><!--queria ahcer un grid de 4x4 o 1:1 para imagen y texto-->
-        <h2 class="abstract_c">Contacto y Pedidos</h2>
-        <p class="pedidos_p">Pedir tu café es muy fácil. Hacemos envíos solo dentro de México.</p>
+    <section class="section section--light ig-section">
+        <div class="section__head section__head--row">
+            <div>
+                <p class="eyebrow">Instagram</p>
+                <h2 class="section__title">Síguenos en @caffe1100m</h2>
+            </div>
+            <a class="btn" href="https://www.instagram.com/caffe1100m/" target="_blank" rel="noopener">Ver Instagram<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+        </div>
+        <div class="ig-grid">
+            <picture><source srcset="img/initi_1.webp" type="image/webp"><img src="img/initi_1.jpg" alt="Camión cargado de cerezas de café recién cosechadas en Huatusco" class="ig-grid__img" width="1200" height="799" loading="lazy"></picture>
+            <picture><source srcset="img/finca-sombra.webp" type="image/webp"><img src="img/finca-sombra.jpg" alt="Cafetos creciendo bajo árboles altos en la finca" class="ig-grid__img" width="1000" height="1778" loading="lazy"></picture>
+            <picture><source srcset="img/contact_1.webp" type="image/webp"><img src="img/contact_1.jpg" alt="Rama de cafeto con cerezas verdes, amarillas y rojas" class="ig-grid__img" width="1200" height="1600" loading="lazy"></picture>
+            <picture><source srcset="img/finca-familia.webp" type="image/webp"><img src="img/finca-familia.jpg" alt="Integrante de la familia Marini sonriendo entre los cafetos" class="ig-grid__img" width="1000" height="1778" loading="lazy"></picture>
+        </div>
+    </section>
+
+    <section class="section section--paper2 order" id="contact">
+        <div class="section__head">
+            <p class="eyebrow">Cómo pedir</p>
+            <h2 class="section__title">Pedir tu café es muy fácil</h2>
+            <p class="section__lead">Hacemos envíos solo dentro de México.</p>
+        </div>
         <ol class="order-steps">
             <li class="order-steps__item"><strong>Arma tu pedido</strong> Elige tus cafés, la presentación y la molienda, y agrégalos al carrito.</li>
             <li class="order-steps__item"><strong>Envíalo por WhatsApp</strong> Te confirmamos disponibilidad y el costo de envío según tu código postal.</li>
@@ -169,44 +184,22 @@
             <li class="order-steps__item"><strong>Recíbelo en casa</strong> Enviamos a toda la República Mexicana con Envia.</li>
         </ol>
         <p class="order-cta"><a class="btn" href="#products">Armar mi pedido</a></p>
-        <div class="three__grid-items">
-            <div class="img_contact" role="img" aria-label="Rama de cafeto con cerezas verdes, amarillas y rojas"></div>
-            <div class="contact_list">
-                <ul class="social-list_p">
-                    <li class="social-list__item">
-                        <a class="social-list__link" href="https://www.facebook.com/caffe1100m/">
-                            <i class="fab fa-facebook fa-3x"> <strong>caffe1100m</strong></i> 
-                        </a>
-                    </li>
-                    <li class="social-list__item">
-                        <a class="social-list__link" href="https://www.instagram.com/caffe1100m/">
-                            <i class="fab fa-instagram fa-3x" > <strong>@caffe1100m</strong></i>
-                        </a>
-                    </li>
-    
-                    <li class="social-list__item">
-                        <a class="social-list__link" href="https://wa.me/522731422271"> 
-                                <i class="fab fa-whatsapp fa-3x"> <strong>+52 273 142 2271</strong></i> 
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <div class="location">
-            <div class="col1_location">
-                <h3>Punto de venta</h3>
-                <p class="p_location"> 
-                    Encuentranos en: <br>
-                    Ave. 2 pte 433 <br>
-                    Huatusco, Veracruz, México. <br>
-                    CP 94100 <br>
-                </p>
-            </div>
-            <iframe class="mapa_wrap" title="Mapa: ubicación de Caffè 1100m en Huatusco, Veracruz" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.055976185695!2d-96.96200388512597!3d19.14902688704606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c4dd39ca5e693b%3A0xbb54ffd957852d79!2sCaff%C3%A8%201100m!5e0!3m2!1sit!2sit!4v1603142095667!5m2!1sit!2sit" width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
-        </div>
-    </div>
-    </section>
 
+        <div class="contact">
+            <div class="contact__info">
+                <h3 class="contact__title">Contacto</h3>
+                <ul class="contact__list">
+                    <li><a href="https://wa.me/522731422271" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp: 273 142 2271</a></li>
+                    <li><a href="https://www.instagram.com/caffe1100m/" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> Instagram: @caffe1100m</a></li>
+                    <li><a href="https://www.facebook.com/caffe1100m/" target="_blank" rel="noopener"><i class="fab fa-facebook" aria-hidden="true"></i> Facebook: caffe1100m</a></li>
+                    <li><a href="mailto:info@caffe1100m.com"><i class="far fa-envelope" aria-hidden="true"></i> info@caffe1100m.com</a></li>
+                </ul>
+                <h3 class="contact__title">Punto de venta</h3>
+                <p class="contact__address">Av. 2 Poniente 433<br>Huatusco, Veracruz, México<br>C.P. 94100</p>
+            </div>
+            <iframe class="contact__map" title="Mapa: ubicación de Caffè 1100m en Huatusco, Veracruz" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.055976185695!2d-96.96200388512597!3d19.14902688704606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c4dd39ca5e693b%3A0xbb54ffd957852d79!2sCaff%C3%A8%201100m!5e0!3m2!1ses!2smx!4v1603142095667!5m2!1ses!2smx" allowfullscreen></iframe>
+        </div>
+    </section>
 
     <footer  class="footer">
         <div class="footer__email">

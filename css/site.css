@@ -26,11 +26,20 @@ body{
     color: var(--clr-ink);
     -webkit-font-smoothing: antialiased;
 }
+p{
+    padding: 0;
+    text-align: inherit;
+}
+.about_text_p{
+    padding: 0 1.5em;
+    text-align: center;
+}
 h1, h2, h3{
     font-family: var(--ff-primary);
     font-weight: 400;
     letter-spacing: .02em;
 }
+img{ height: auto; }
 :focus{ outline: none; }
 :focus-visible{
     outline: 3px solid var(--clr-kraft);
@@ -205,39 +214,106 @@ h1, h2, h3{
     .nav__open{ overflow: hidden; }
 }
 
-/* ---------- Hero ---------- */
+/* ---------- Hero: del productor a tu taza ---------- */
 .hero,
 #home.hero{
     position: relative;
     display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
+    align-items: center;
     min-height: 100vh;
     min-height: 100svh;
-    padding: calc(var(--header-h) + 2.5rem) var(--page-pad) 0;
+    padding: calc(var(--header-h) + 2rem) var(--page-pad) clamp(2.5rem, 6vw, 4.5rem);
     overflow: hidden;
     background:
-        radial-gradient(120% 80% at 85% 100%, rgba(76, 132, 126, .38) 0%, rgba(76, 132, 126, 0) 60%),
-        radial-gradient(90% 60% at 0% 0%, rgba(201, 160, 115, .12) 0%, rgba(201, 160, 115, 0) 60%),
+        radial-gradient(70% 70% at 82% 60%, rgba(76, 132, 126, .42) 0%, rgba(76, 132, 126, 0) 65%),
+        radial-gradient(60% 50% at 0% 0%, rgba(201, 160, 115, .14) 0%, rgba(201, 160, 115, 0) 60%),
         var(--clr-ink);
     color: #fff;
+}
+.hero__inner{
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 5rem);
+    width: 100%;
+    max-width: var(--page-max);
+    margin: 0 auto;
+}
+.hero__eyebrow,
+.eyebrow{
+    margin: 0 0 1rem;
+    font-size: .86rem;
+    font-weight: 700;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+}
+.hero__eyebrow{ color: var(--clr-kraft); }
+.hero__title{
+    font-size: clamp(3.3rem, 7.6vw, 6.8rem);
+    line-height: .9;
+    letter-spacing: .01em;
+}
+.hero__title-accent{
+    display: block;
+    color: var(--clr-kraft);
+}
+.hero__lead{
+    max-width: 33rem;
+    margin: 1.5rem 0 2rem;
+    color: rgba(255, 255, 255, .86);
+    font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+    line-height: 1.6;
+}
+.hero__actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .9rem;
+}
+.hero__facts{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .9rem 2.2rem;
+    margin: 2.4rem 0 0;
+    padding: 1.2rem 0 0;
+    border-top: 1px solid var(--clr-line);
+    list-style: none;
+    color: rgba(255, 255, 255, .72);
+    font-size: .92rem;
+    line-height: 1.3;
+}
+.hero__facts strong{
+    display: block;
+    color: #fff;
+    font-family: var(--ff-primary);
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: .04em;
+}
+
+/* Lado derecho: la finca (video de la cosecha) y la bolsa que llega a casa */
+.hero__visual{
+    position: relative;
+    justify-self: end;
+    width: 100%;
+    max-width: 540px;
+    aspect-ratio: 1 / 1.1;
 }
 /* La montaña del logotipo, dibujada con una máscara: la luz que la recorre es la "niebla" */
 .hero__mountain{
     position: absolute;
-    right: var(--page-pad);
-    bottom: 5.6rem;
-    width: min(780px, 60%);
+    left: -22%;
+    right: -12%;
+    bottom: -4%;
     aspect-ratio: 2.69 / 1;
     -webkit-mask: url(../img/mountain.svg) center / contain no-repeat;
     mask: url(../img/mountain.svg) center / contain no-repeat;
     background: linear-gradient(100deg,
-        rgba(255, 255, 255, .16) 0%,
-        rgba(255, 255, 255, .16) 30%,
+        rgba(255, 255, 255, .2) 0%,
+        rgba(255, 255, 255, .2) 30%,
         rgba(159, 208, 201, .95) 46%,
         rgba(255, 255, 255, .9) 52%,
-        rgba(255, 255, 255, .16) 70%,
-        rgba(255, 255, 255, .16) 100%);
+        rgba(255, 255, 255, .2) 70%,
+        rgba(255, 255, 255, .2) 100%);
     background-size: 320% 100%;
     animation: niebla 16s ease-in-out infinite alternate;
     pointer-events: none;
@@ -246,78 +322,179 @@ h1, h2, h3{
     from{ background-position: 100% 0; }
     to{ background-position: 0% 0; }
 }
-.hero__content{
-    position: relative;
-    max-width: 44rem;
-    margin-bottom: clamp(2rem, 6vh, 4.5rem);
+.hero__card{
+    position: absolute;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 22px;
+    background: #1b1b1b;
+    box-shadow: 0 34px 60px -28px rgba(0, 0, 0, .9);
 }
-.hero__eyebrow,
-.eyebrow{
-    margin: 0 0 1rem;
-    padding: 0;
-    font-size: .88rem;
-    font-weight: 700;
-    letter-spacing: .22em;
-    text-align: left;
-    text-transform: uppercase;
+.hero__card--farm{
+    top: 0;
+    right: 0;
+    width: 62%;
+    aspect-ratio: 9 / 14.5;
 }
-.hero__eyebrow{ color: var(--clr-kraft); }
-.hero__title{
-    font-size: clamp(3.4rem, 10.5vw, 8.2rem);
-    line-height: .9;
-    letter-spacing: .01em;
-    text-wrap: balance;
+.hero__card--cup{
+    left: 0;
+    bottom: 5%;
+    z-index: 2;
+    width: 54%;
+    aspect-ratio: 1 / 1;
 }
-.hero__lead{
-    max-width: 34rem;
-    margin: 1.5rem 0 2rem;
-    padding: 0;
-    color: rgba(255, 255, 255, .86);
-    font-size: clamp(1.05rem, 1.6vw, 1.3rem);
-    line-height: 1.55;
-    text-align: left;
+.hero__card picture{ display: block; height: 100%; }
+.hero__video,
+.hero__bag{
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
 }
-.hero__actions{
-    display: flex;
-    flex-wrap: wrap;
-    gap: .9rem;
-}
-.hero__facts{
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-    margin: 0 calc(var(--page-pad) * -1);
-    padding: 1.1rem var(--page-pad);
-    border-top: 1px solid var(--clr-line);
-    background: rgba(15, 15, 15, .55);
-    list-style: none;
-    color: rgba(255, 255, 255, .78);
-    font-size: .92rem;
+.hero__tag{
+    position: absolute;
+    left: .7rem;
+    bottom: .7rem;
+    max-width: calc(100% - 1.4rem);
+    padding: .4em .85em;
+    border-radius: 999px;
+    background: rgba(15, 15, 15, .8);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .03em;
     line-height: 1.3;
 }
-.hero__facts strong{
-    display: block;
-    color: #fff;
-    font-family: var(--ff-primary);
-    font-size: 1.45rem;
-    font-weight: 400;
-    letter-spacing: .04em;
+.hero__card--farm .hero__tag{
+    top: .7rem;
+    bottom: auto;
 }
-@media (max-width: 700px){
-    .hero__mountain{
-        right: -18%;
-        bottom: 8.6rem;
-        width: 135%;
-        opacity: .55;
+.hero__tag--kraft{
+    background: var(--clr-kraft);
+    color: var(--clr-ink);
+}
+@media (max-width: 880px){
+    .hero,
+    #home.hero{ min-height: 0; }
+    .hero__inner{ grid-template-columns: 1fr; }
+    .hero__visual{
+        justify-self: center;
+        max-width: 430px;
+        margin-top: .5rem;
     }
-    .hero__facts{ grid-template-columns: repeat(2, 1fr); }
     .hero__actions .button{ flex: 1 1 auto; }
 }
 @media (prefers-reduced-motion: reduce){
     html{ scroll-behavior: auto; }
     .hero__mountain{ animation: none; background-position: 45% 0; }
-    .button, .btn{ transition: none; }
+    .button, .btn, .shop-card{ transition: none; }
+}
+
+/* ---------- El camino de tu café ---------- */
+.journey{
+    padding: clamp(3rem, 7vw, 5.5rem) var(--page-pad);
+    background: var(--clr-ink);
+    color: #fff;
+    border-top: 1px solid var(--clr-line);
+}
+.journey__head{
+    max-width: var(--page-max);
+    margin: 0 auto clamp(1.5rem, 4vw, 2.5rem);
+}
+.journey .eyebrow{ color: var(--clr-kraft); }
+.journey__title{
+    font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+    line-height: .95;
+}
+.journey__lead{
+    max-width: 36rem;
+    margin: .9rem 0 0;
+    color: rgba(255, 255, 255, .8);
+    font-size: 1.12rem;
+    line-height: 1.55;
+}
+.journey__steps{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(.8rem, 1.6vw, 1.4rem);
+    max-width: var(--page-max);
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+.journey__step{
+    position: relative;
+    aspect-ratio: 3 / 4.2;
+    border-radius: 18px;
+    background: #1b1b1b;
+}
+.journey__step picture{
+    display: block;
+    height: 100%;
+    overflow: hidden;
+    border-radius: inherit;
+}
+.journey__img{
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+}
+.journey__text{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 3.5rem 1rem 1rem;
+    border-radius: 0 0 18px 18px;
+    background: linear-gradient(to top, rgba(15, 15, 15, .94) 0%, rgba(15, 15, 15, .75) 55%, rgba(15, 15, 15, 0) 100%);
+}
+.journey__n{
+    display: block;
+    color: var(--clr-kraft);
+    font-family: var(--ff-primary);
+    font-size: 1.1rem;
+    letter-spacing: .12em;
+}
+.journey__text h3{
+    margin: .15rem 0 .35rem;
+    font-size: clamp(1.25rem, 1.9vw, 1.7rem);
+    line-height: 1;
+}
+.journey__text p{
+    margin: 0;
+    color: rgba(255, 255, 255, .84);
+    font-size: .95rem;
+    line-height: 1.4;
+}
+/* flecha entre pasos */
+.journey__step:not(:last-child)::after{
+    content: '→';
+    position: absolute;
+    top: 38%;
+    right: calc(clamp(.8rem, 1.6vw, 1.4rem) / -2 - 17px);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--clr-kraft);
+    color: var(--clr-ink);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1;
+}
+@media (max-width: 900px){
+    .journey__steps{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .journey__step:nth-child(2)::after{ display: none; }
+}
+@media (max-width: 400px){
+    .journey__text{ padding: 2.5rem .7rem .7rem; }
+    .journey__text p{ font-size: .85rem; }
 }
 
 /* ---------- Secciones nuevas ---------- */
@@ -398,6 +575,178 @@ h1, h2, h3{
     border-radius: 16px;
     background: #000;
 }
-.ig-section{ padding-top: 1rem; }
 /* páginas sin hero: el contenido empieza debajo del encabezado fijo */
 .section_about{ margin-top: var(--header-h); }
+
+/* ---------- Sección oscura: la finca ---------- */
+.section--dark{
+    background: var(--clr-ink);
+    color: rgba(255, 255, 255, .86);
+}
+.section--dark .eyebrow{ color: var(--clr-kraft); }
+.section--dark .section__title{ color: #fff; }
+.section--paper2{ background: #fff; }
+.finca .promo-video{
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0;
+}
+.feature{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 4.5rem);
+    max-width: 1100px;
+    margin: clamp(2.5rem, 7vw, 5.5rem) auto 0;
+}
+.feature--flip .feature__media{ order: 2; }
+.feature__media picture{ display: block; }
+.feature__img{
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.feature__text h3{
+    margin-bottom: 1rem;
+    color: #fff;
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    line-height: .98;
+}
+.feature__text p{
+    max-width: 32rem;
+    margin: 0 0 1.2rem;
+    font-size: 1.1rem;
+    line-height: 1.65;
+}
+.text-link{
+    color: var(--clr-accent-soft);
+    text-underline-offset: 3px;
+}
+.text-link:hover{ color: #fff; }
+@media (max-width: 760px){
+    .feature{ grid-template-columns: 1fr; }
+    .feature--flip .feature__media{ order: 0; }
+    .feature__img{ aspect-ratio: 1 / 1; }
+}
+
+/* ---------- Instagram ---------- */
+.ig-section{ padding-top: clamp(3.5rem, 8vw, 6.5rem); }
+.section__head--row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+}
+.ig-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(.6rem, 1.5vw, 1.2rem);
+    max-width: var(--page-max);
+    margin: 0 auto;
+}
+.ig-grid picture{ display: block; }
+.ig-grid__img{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+}
+@media (max-width: 700px){
+    .ig-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- Cómo pedir y contacto ---------- */
+.order .order-steps{
+    max-width: var(--page-max);
+    margin: 0 auto 2rem;
+    padding: 0;
+    font-family: var(--ff-secondary);
+}
+.order .order-steps__item{
+    padding: 1.4rem;
+    border-radius: 16px;
+    background: var(--clr-paper);
+    box-shadow: none;
+    text-align: left;
+    line-height: 1.5;
+}
+.order .order-steps__item::before{
+    margin: 0 0 .9rem;
+    background: var(--clr-ink);
+    text-align: center;
+}
+.order .order-steps__item strong{ margin-bottom: .2rem; font-size: 1.4rem; }
+.order .order-cta{
+    max-width: var(--page-max);
+    margin: 0 auto;
+    text-align: left;
+}
+.contact{
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+    max-width: var(--page-max);
+    margin: clamp(2.5rem, 6vw, 4.5rem) auto 0;
+    padding-top: clamp(2.5rem, 6vw, 4.5rem);
+    border-top: 1px solid rgba(15, 15, 15, .12);
+}
+.contact__title{
+    margin-bottom: .8rem;
+    font-size: 1.7rem;
+}
+.contact__list{
+    margin: 0 0 2.2rem;
+    padding: 0;
+    list-style: none;
+}
+.contact__list a{
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: .7rem 0;
+    border-bottom: 1px solid rgba(15, 15, 15, .1);
+    color: var(--clr-ink);
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+.contact__list a:hover{ color: var(--clr-accent-dark); }
+.contact__list i{
+    width: 1.4em;
+    color: var(--clr-accent-dark);
+    font-size: 1.25rem;
+    text-align: center;
+}
+.contact__address{
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+.contact__map{
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    border: 0;
+    border-radius: 16px;
+}
+@media (max-width: 760px){
+    .contact{ grid-template-columns: 1fr; }
+}
+
+/* ---------- Pie de página ---------- */
+.footer{
+    padding: 3rem var(--page-pad);
+    background: var(--clr-ink);
+    background-image: none;
+    font-family: var(--ff-secondary);
+    font-size: 1rem;
+}
+.footer__email{ color: var(--clr-accent-soft); }
+.footer .fab{ color: var(--clr-accent-soft); }
+.social-list__item1{ height: auto; }
+.footer__email,
+.footer__social{ padding-top: 0; align-self: center; }
+@media (max-width: 600px){
+    .footer{ background: var(--clr-ink); }
+}

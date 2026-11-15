@@ -35,6 +35,17 @@ if (window.matchMedia('(max-width: 700px)').matches) {
 
 
 
+// Video de la cosecha en el hero: solo se descarga si el visitante no pidió menos movimiento ni ahorro de datos
+var heroVideo = document.querySelector('.hero__video[data-src]');
+if (heroVideo) {
+    var lessMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    if (!lessMotion && !saveData) {
+        heroVideo.src = heroVideo.dataset.src;
+        heroVideo.play().catch(function () {});
+    }
+}
+
 // Año del copyright siempre al día
 document.querySelectorAll('.js-year').forEach(function (el) {
     el.textContent = new Date().getFullYear();
