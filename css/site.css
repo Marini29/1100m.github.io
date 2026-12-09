@@ -752,18 +752,75 @@ img{
     font-size: 1.25rem;
     text-align: center;
 }
-.contact__address{
-    margin: 0;
+/* Aviso "Ahora todo es en línea" (reemplaza el antiguo punto de venta) */
+.online-card{
+    position: relative;
+    overflow: hidden;
+    align-self: start;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    border-radius: 20px;
+    background:
+        radial-gradient(80% 70% at 90% 100%, rgba(76, 132, 126, .45) 0%, rgba(76, 132, 126, 0) 70%),
+        var(--clr-ink);
+    color: rgba(255, 255, 255, .86);
+}
+.online-card__mountain{
+    position: absolute;
+    right: -8%;
+    bottom: -10%;
+    width: 85%;
+    aspect-ratio: 2.69 / 1;
+    -webkit-mask: url(../img/mountain.svg) center / contain no-repeat;
+    mask: url(../img/mountain.svg) center / contain no-repeat;
+    background: rgba(255, 255, 255, .14);
+    pointer-events: none;
+}
+.online-card > :not(.online-card__mountain){ position: relative; }
+.online-card .eyebrow{ color: var(--clr-kraft); }
+.online-card__title{
+    margin-bottom: .9rem;
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: .95;
+}
+.online-card__text{
+    margin: 0 0 1.2rem;
     font-size: 1.1rem;
     line-height: 1.6;
 }
-.contact__map{
-    width: 100%;
-    height: 100%;
-    min-height: 340px;
-    border: 0;
-    border-radius: 16px;
+.online-card__list{
+    margin: 0 0 1.4rem;
+    padding: 0;
+    list-style: none;
 }
+.online-card__list li{
+    position: relative;
+    margin-bottom: .55rem;
+    padding-left: 1.6rem;
+    line-height: 1.5;
+}
+.online-card__list li::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: .5em;
+    width: .65rem;
+    height: .65rem;
+    border-radius: 50%;
+    background: var(--clr-kraft);
+}
+.online-card__foot{
+    margin: 0;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--clr-line);
+    font-size: 1rem;
+}
+.online-card__foot a{
+    color: var(--clr-kraft);
+    font-weight: 700;
+    text-underline-offset: 3px;
+}
+.online-card__foot a:hover{ color: #fff; }
 @media (max-width: 760px){
     .contact{ grid-template-columns: 1fr; }
 }
